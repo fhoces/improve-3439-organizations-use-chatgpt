@@ -1,0 +1,3 @@
+Tests on made-up files (MADE UP, FOR EXECUTION ONLY), 2026-12-23: 63 passed
+25 deliberate errors put into code/tokens_growth.py one at a time: 25 caught (4 of them only after test_edges_of_the_rules was added).
+Second check, by another agent: 12 more, 11 caught; the twelfth (blank tokens left missing) changes no result, because sums skip them.

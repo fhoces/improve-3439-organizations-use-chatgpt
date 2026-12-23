@@ -1,0 +1,4 @@
+file	address	date	sha256	note
+the paper's PDF, version 1; page numbers in this folder are PDF pages of this file	https://arxiv.org/pdf/2608.12236v1	2026-12-21	73f2cc2eb30303ba5251880b79033d6982ea2967d62cfcf31905f7a843021ef0	not copied here
+arxiv-source/fig/enterprise_output_tokens_monthly_by_adoption_cohort.png	https://arxiv.org/e-print/2608.12236	2026-12-23	b204ff2526e4ecdb01ed6ecd0e968df6336dbeb90e47c1d7775426f6b6c3ef45	from the source archive, sha256 186c157b3282719d9c55a7a854d6dad43d950b1cb87ebd812adb653c531d55d9; arXiv non-exclusive licence, not to be republished
+arxiv-source/fig/enterprise_output_tokens_monthly_by_adoption_cohort_by_scope.png	https://arxiv.org/e-print/2608.12236	2026-12-23	3d5871a309f3c960ec74c16c553bda7f0f306cae13d760202c522ed39a96607e	from the source archive, sha256 186c157b3282719d9c55a7a854d6dad43d950b1cb87ebd812adb653c531d55d9; arXiv non-exclusive licence, not to be republished

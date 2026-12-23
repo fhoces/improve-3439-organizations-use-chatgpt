@@ -1,0 +1,14 @@
+choice	options	chosen	why	place in the paper
+From weeks to calendar months	spread the week's tokens over its days (prorate); month of the first day (start); month of the middle day (middle); daily records (--unit day)	prorate, switch --month-rule; daily records are better when they exist	not stated. The totals plotted in Figure 3 grow more smoothly per calendar day than per whole week (out/checks_printed.txt, section 4), which speaks against whole weeks with one first day for all firms; it cannot rule out whole weeks that begin on each firm's own day; an inference	PDF pages 7 and 26
+First day of a week	one weekday for all; each organization's own adoption day	the dates in the input file	the paper numbers weeks from each organization's adoption date and does not say on which day they begin; the code takes both	PDF page 7
+Tokens of the week of adoption	count, spread from the adoption date on; skip	count, switch --adoption-week	organizations enter the panel in the week they adopt; tokens count only after the adoption date	PDF pages 7 and 26
+Is the adoption date itself counted	yes; no	yes	"after each firm's adoption date" is read as from that date on; one day	PDF page 26
+Last week of the panel, across March 31, 2026	records end on March 31 (cut); whole week recorded, days in April left out (full)	cut, switch --last-week	the panel ends on March 31, 2026; not stated for usage	PDF page 7
+Organizations whose workspace ended	keep their tokens up to the end; drop them	keep, switch --ended	they remain in the panel while the workspace is active	PDF page 7
+"Analysis sample" of Figure 3	every organization of the panel; a marked subset	every organization, switch --sample with a column in_analysis_sample	section 3.1 and Figure 1 name no other restriction for the first sample	PDF pages 7 and 26
+Country	all; United States only	all	the paper limits only the public-company sample to the United States	PDF page 9
+Several adoption dates for one organization	earliest; latest; one per workspace	earliest	"the quarter in which each firm first adopted"	PDF page 26
+Several workspaces of one organization	the holder adds them up; the code does	the holder adds them up; two lines for one week are refused	not stated	PDF page 7
+Firms "adopted by June 2025"	cohorts up to 2025Q2; adopted before June 1	cohorts up to 2025Q2	the paper describes them as firms that adopted between January 2024 and June 2025	PDF pages 3 and 10
+"About half of the growth"	(C1 - C0) / (T1 - T0), C the firms adopted by 2025Q2, T all firms	this	with sevenfold and fourfold it gives one half, as the paper says	PDF page 3
+Blank tokens	zero; missing	zero	weeks without activity are kept with zero usage	PDF page 7

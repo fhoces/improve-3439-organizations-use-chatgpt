@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pdf
+*.zip
+*.tar.gz
+panel.csv
+improved/result/
+improved/inputs/*
+!improved/inputs/SOURCES.tsv

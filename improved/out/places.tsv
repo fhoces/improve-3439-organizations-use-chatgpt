@@ -1,0 +1,15 @@
+place	date	result
+arXiv page and source of the paper (version 1)	2026-12-23	no code or data; the source holds text, tables and figure images
+David Holtz's page (daveholtz.net, daveholtz.net/research)	2026-12-23	paper listed, link to the PDF only
+Prasanna Tambe's page (tambep.github.io)	2026-12-23	no mention of code or data for this paper
+Aaron Chatterji, one address tried (aaronchatterji.com)	2026-12-23	no answer
+GitHub, three repository searches	2026-12-23	nothing by the authors
+GitHub, accounts under the names of Tambe (2) and Rakholia (2)	2026-12-23	no repository of this paper
+GitHub, organization openai, words signals and enterprise	2026-12-23	nothing
+DataCite (Harvard Dataverse, openICPSR, Zenodo, Dryad)	2026-12-23	no candidate
+Zenodo, title	2026-12-23	0
+Hugging Face, datasets of OpenAI	2026-12-23	16 datasets, none related
+OpenAI Signals, data download page	2026-12-23	use by individuals, not by firms
+OpenAI Enterprise Signals page	2026-12-23	no download
+NBER, a Summer Institute page	2026-12-23	refused (403)
+arXiv source of the companion paper, 2606.26959	2026-12-23	text, figures and tables; no code or data

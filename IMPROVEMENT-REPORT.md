@@ -5,8 +5,8 @@
 | Study | How Organizations Use AI: Evidence from ChatGPT |
 | Authors | Aaron Chatterji, David Holtz, Neel Rakholia, Prasanna Tambe and Gawesha Weeratunga, 2026 |
 | Version used | arXiv 2608.12236, version 1, August 2026, https://arxiv.org/abs/2608.12236 |
-| Census score before | 3 of 7: code and data not published; the data are OpenAI's private records |
-| Census score after | 4 of 7: code now exists, and it cannot run without OpenAI's records; mark "our code" |
+| Census score before | 2 of 6: code and data not published; the data are OpenAI's private records |
+| Census score after | 3 of 6: code now exists, and it cannot run without OpenAI's records; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 3.22 dollars at API list prices: 1.89 for the searches, the code and its checks and 1.33 for the second check and this repository |
